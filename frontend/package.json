@@ -1,0 +1,25 @@
+{
+  "name": "novel-notebook-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "predev": "npm run build:snake-wasm",
+    "dev": "vite",
+    "prebuild": "npm run build:snake-wasm",
+    "build": "vite build",
+    "build:snake-wasm": "node ../scripts/build-snake-wasm.mjs",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-router-dom": "^7.6.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.1",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.3"
+  }
+}

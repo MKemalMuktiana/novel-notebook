@@ -1,0 +1,145 @@
+{
+  "findings": [],
+  "meta": {
+    "environment": "Lokal (Go + React Vite)",
+    "executiveSummary": "",
+    "iterationDate": "2026-12-07",
+    "verificationPlan": "Uji ulang tugas T1-T5 pada peserta baru setelah perbaikan prioritas Berat dan Sedang diterapkan."
+  },
+  "participants": [
+    {
+      "code": "P01",
+      "consentGiven": true,
+      "dateTime": "2026-12-07T20:11",
+      "deviceBrowser": "laptop / opera",
+      "id": "part_1796674299524_1",
+      "markdownExperience": "Belum",
+      "mostConfusing": "",
+      "mostHelpful": "",
+      "overallScore": 4,
+      "participantName": "T. S",
+      "sessionDate": "2026-12-01",
+      "suggestion": "",
+      "tasks": {
+        "T1": {
+          "durationSec": 10,
+          "easeScore": 1,
+          "endTime": "03:17:42",
+          "feedback": "",
+          "observerNotes": "",
+          "severity": "",
+          "startTime": "03:17:32",
+          "status": "Berhasil"
+        },
+        "T2": {
+          "durationSec": 0,
+          "easeScore": "",
+          "endTime": "",
+          "feedback": "",
+          "observerNotes": "",
+          "severity": "",
+          "startTime": "",
+          "status": "Belum"
+        },
+        "T3": {
+          "durationSec": 0,
+          "easeScore": "",
+          "endTime": "",
+          "feedback": "",
+          "observerNotes": "",
+          "severity": "",
+          "startTime": "",
+          "status": "Belum"
+        },
+        "T4": {
+          "durationSec": 0,
+          "easeScore": "",
+          "endTime": "",
+          "feedback": "",
+          "observerNotes": "",
+          "severity": "",
+          "startTime": "",
+          "status": "Belum"
+        },
+        "T5": {
+          "durationSec": 0,
+          "easeScore": "",
+          "endTime": "",
+          "feedback": "",
+          "observerNotes": "",
+          "severity": "",
+          "startTime": "",
+          "status": "Belum"
+        }
+      },
+      "writingHabit": "penulis fiksi di docs"
+    },
+    {
+      "code": "P02",
+      "consentGiven": true,
+      "dateTime": "2026-12-07T20:15",
+      "deviceBrowser": "Laptop / Chrome",
+      "id": "part_1796674535704_2",
+      "markdownExperience": "Pernah",
+      "mostConfusing": "menambah buku",
+      "mostHelpful": "mengubah warna",
+      "overallScore": 7,
+      "participantName": "R. P",
+      "sessionDate": "2026-12-04",
+      "suggestion": "tambahkan kustomisasi warna",
+      "tasks": {
+        "T1": {
+          "durationSec": 1,
+          "easeScore": 5,
+          "endTime": "03:20:23",
+          "feedback": "",
+          "observerNotes": "",
+          "severity": "",
+          "startTime": "03:20:22",
+          "status": "Berhasil sebagian"
+        },
+        "T2": {
+          "durationSec": 8,
+          "easeScore": 5,
+          "endTime": "03:20:41",
+          "feedback": "",
+          "observerNotes": "",
+          "severity": "",
+          "startTime": "03:20:33",
+          "status": "Berhasil sebagian"
+        },
+        "T3": {
+          "durationSec": 5,
+          "easeScore": 5,
+          "endTime": "03:20:57",
+          "feedback": "",
+          "observerNotes": "",
+          "severity": "",
+          "startTime": "03:20:52",
+          "status": "Berhasil sebagian"
+        },
+        "T4": {
+          "durationSec": 16,
+          "easeScore": 2,
+          "endTime": "03:21:19",
+          "feedback": "",
+          "observerNotes": "",
+          "severity": "",
+          "startTime": "03:21:03",
+          "status": "Belum"
+        },
+        "T5": {
+          "durationSec": 0,
+          "easeScore": 1,
+          "endTime": "",
+          "feedback": "",
+          "observerNotes": "",
+          "severity": "",
+          "startTime": "",
+          "status": "Gagal"
+        }
+      },
+      "writingHabit": "Penulis di GWP"
+    }
+  ]
+}

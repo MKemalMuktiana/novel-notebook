@@ -1,0 +1,30 @@
+{
+  "novels": [
+    {
+      "id": "nvl_ecbb9457a21ea716",
+      "title": "forgoin",
+      "synopsis": "ini cerita tentang forgoin",
+      "chapters": [
+        {
+          "id": "chp_635c53766120c689",
+          "title": "bab 1, prolog",
+          "content": "ini adalah prolog yang sangat pendek",
+          "wordCount": 6,
+          "writingTime": 15,
+          "lastActivityAt": "2026-12-07T19:32:16.910Z",
+          "updatedAt": "2026-12-07T19:32:16Z"
+        }
+      ],
+      "createdAt": "2026-12-07T19:31:31Z",
+      "updatedAt": "2026-12-07T19:32:16Z"
+    },
+    {
+      "id": "nvl_ab15520b4fd37c61",
+      "title": "tes",
+      "synopsis": "tes",
+      "chapters": [],
+      "createdAt": "2026-12-08T01:23:52Z",
+      "updatedAt": "2026-12-08T01:23:52Z"
+    }
+  ]
+}

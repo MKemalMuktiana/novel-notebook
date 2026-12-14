@@ -1,0 +1,10 @@
+# Dependencies
+frontend/node_modules/
+frontend/dist/
+
+# Runtime JSON data (uncomment if you don't want to commit local drafts)
+# backend/data/*.json
+
+# Binaries
+*.exe
+*.out
